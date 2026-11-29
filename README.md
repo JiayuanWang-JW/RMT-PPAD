@@ -142,10 +142,10 @@ Since we extended the label size for lane line testing, please use our provided 
 
 - Download the images from [images](https://bdd-data.berkeley.edu/).
 
-- Pre-trained model: [RMT-PPAD](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/EVvXPuqxXdRAkIuAVdth14gBYKuDJ6XqlA2ppRHsmeQN_w?e=hKcXJX).
+- Pre-trained model: [RMT-PPAD](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/IQBb1z7qsV3UQJCLgFXbYdeIAWCrgyel6pQNqaUR7JnkDf8?e=d0j2UV).
   
-- Download the annotations of detection from [labels](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/EV2FyiQg0llNpBL2F5hnEi0BwfEFTP3jckw7adfLSXPzrQ?e=jSaTOO). 
-- Download the annotations of lane line segmentation and drivable area segmentation from [mask](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/EXrUtDWQ5vlAgzaGopIC3foBZXbs5JNNJRgvR4XotO2cgg?e=CVLOHg).
+- Download the annotations of detection from [labels](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/IQBdhcokINJZTaQS9heYZxItAcsD_Nwp5k-LAozCSgGxajE?e=GyBddu). 
+- Download the annotations of lane line segmentation and drivable area segmentation from [mask](https://uwin365-my.sharepoint.com/:u:/g/personal/wang621_uwindsor_ca/IQB61LQ1kOb5QIM2hqKSAt36AZFH0tSu7OwFXliRCyzVLW0?e=H0B7Cv).
 
 We recommend the dataset directory structure to be the following:
 
