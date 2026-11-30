@@ -204,7 +204,7 @@ If you find our paper and code useful for your research, please consider giving 
 
 ```BibTeX
 @ARTICLE{wang2026rmt,
-  author={Wang, Jiayuan and Wu, Q. M. Jonathan and Zhang, Ning},
+  author={Wang, Jiayuan and Wu, QM Jonathan and Zhang, Ning and Suto, Katsuya},
   journal={IEEE Transactions on Mobile Computing}, 
   title={RMT-PPAD: Real-time multi-task learning for panoptic perception in autonomous driving}, 
   year={2026},
